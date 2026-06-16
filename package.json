@@ -1,0 +1,16 @@
+{
+  "name": "micro-frontends",
+  "version": "1.0.0",
+  "scripts": {
+    "start:shared": "react-scripts start --app microfrontends/shared-runtime/App.tsx",
+    "start:independent": "react-scripts start --app microfrontends/independent-runtime/App.tsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "react-scripts": "5.0.1"
+  }
+}
